@@ -1,0 +1,10 @@
+dist/
+node_modules/
+drivers-v1/
+*.exe
+*.zip
+*.log
+.env
+*.lnk
+*.local
+Shooters.json

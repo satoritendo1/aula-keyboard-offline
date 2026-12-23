@@ -1,0 +1,9 @@
+{
+  "name": "aula-keyboard-offline",
+  "productName": "AULA Keyboard Offline",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {"test": "node --test tests.cjs", "build": "node build.cjs"},
+  "engines": {"node": ">=22"}
+}
